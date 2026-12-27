@@ -30,7 +30,7 @@ Flashing replaces whatever is on the board. To be able to go back, save a full c
 Writing `backup.bin` back at address `0x0` restores it. Keep that file private: it can contain your
 Wi-Fi password.
 
-1. Download `plex-now-playing.bin` from this repository's Releases page.
+1. Download [`plex-now-playing.bin`](firmware/plex-now-playing.bin): open it here, then press the download button.
 2. Plug the board in, then open https://espressif.github.io/esptool-js/ in Chrome or Edge. Press
    Connect and pick the board (usually "USB JTAG/serial debug unit"). If it does not connect, hold
    BOOT, press RESET once, let go of BOOT, then try again. The buttons are on the back.
@@ -39,8 +39,11 @@ Wi-Fi password.
 
 Or from a terminal: `esptool.py --chip esp32s3 write_flash 0x0 plex-now-playing.bin`
 
-**Updating:** write `plex-now-playing-update.bin` at `0x10000` instead. That keeps your Wi-Fi and
-Plex sign-in.
+**Updating:** write [`plex-now-playing-update.bin`](firmware/plex-now-playing-update.bin) at
+`0x10000` instead. That keeps your Wi-Fi and Plex sign-in.
+
+The files in `firmware/` are version 1.0.0. That exact build has been tested in an emulator, not on a
+board. Its screen, touch and dimming code is the same as in an earlier build that runs on a V2 board.
 
 ## Set up
 
