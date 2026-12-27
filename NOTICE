@@ -1,0 +1,20 @@
+Plex Now Playing for the Waveshare ESP32-S3-Touch-LCD-3.49 V2
+Licensed under the Apache License 2.0 (see LICENSE), except as noted below.
+
+Adapted code
+  Pin assignments, panel start-up, touch query and IO expander use in main/board.h, main/display.c
+  and main/expander.c are adapted, with changes, from Waveshare's examples (Apache License 2.0):
+  https://github.com/waveshareteam/ESP32-S3-Touch-LCD-3.49-V2
+
+Fonts, in main/fonts
+  The font_ui_*.c files hold glyphs converted from these fonts and stay under the
+  SIL Open Font License 1.1:
+  Montserrat, Copyright 2011 The Montserrat Project Authors (licenses/Montserrat-OFL.txt)
+  Font Awesome 5 Free, Copyright (c) 2022 Fonticons, Inc. (licenses/FontAwesome5-LICENSE.txt)
+
+Not in this repository, but included in the released .bin files
+  LVGL 9.4.0, MIT (licenses/LVGL-MIT.txt)
+  ESP-IDF v5.5, Apache License 2.0, and the third-party parts it lists at
+  https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32s3/COPYRIGHT.html
+
+Plex is a trademark of Plex, Inc. This project is not affiliated with Plex or Waveshare.
